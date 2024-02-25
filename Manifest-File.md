@@ -17,14 +17,14 @@
 
 | Name| Type| Description |
 |:-----------|:-----------|:-----------|
-| allow_random_seed| Boolean| This option will generate a random seed every time a template is loaded and allow the player to change the seed before creating a new world.|
-| base_game_version|Vector [a, b, c]| This is the version of the base game your world template requires, specified as [majorVersion, minorVersion, revision]. We use this to determine what version of the base game resource and behavior packs to apply when your content is used. |
-| description| String| This is a short description of the pack. It will appear in the game below the name of the pack. We recommend keeping it to 1-2 lines. |
-| lock_template_options| Boolean| This option is required for any world templates. This will lock the player from modifying the options of the world. |
-| min_engine_version| String| This is the minimum version of the game that this pack was written for.  This is a required field for resource and behavior packs. This helps the game identify whether any backwards compatibility is needed for your pack. You should always use the highest version currently available when creating packs. |
-| name| String| This is the name of the pack as it appears within Minecraft. This is a required field. |
-| uuid| String| This is a special type of identifier that uniquely identifies this pack from any other pack. UUIDs are written in the format xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx where each x is a hexadecimal value (0-9 or a-f). We recommend using an online service to generate this and guarantee their uniqueness,|
-| version|Vector [a, b, c] or [SemVer](https://semver.org/) String| This is the version of your pack in the format [majorVersion, minorVersion, revision]. The version number is used when importing a pack that has been imported before. The new pack will replace the old one if the version is higher, and ignored if it's the same or lower. |
+| allow_random_seed| Boolean| 이 옵션은 템플릿이 로드될 때마다 임의의 시드를 생성하고 플레이어가 새로운 세계를 만들기 전에 시드를 변경할 수 있도록 합니다.|
+| base_game_version|Vector [a, b, c]| 월드 템플릿이 필요로하는 기본 게임 버전으로, [majorVersion, minorVersion, revision]으로 지정됩니다. 이 값을 통해 콘텐츠가 사용될 때 적용할 기본 게임 리소스 및 동작 팩의 버전을 결정합니다.|
+| description| String| 팩에 대한 간략한 설명입니다. 게임 내 팩 이름 아래에 표시됩니다. 1~2줄로 유지하는 것이 좋습니다.|
+| lock_template_options| Boolean| 이 옵션은 모든 월드 템플릿에 필요합니다. 이 옵션을 설정하면 플레이어가 월드의 옵션을 수정하지 못하게 됩니다.|
+| min_engine_version| String| 이 팩이 작성된 게임의 최소 버전입니다. 리소스 및 동작 팩의 필수 필드입니다. 이는 게임에서 팩에 이전 버전과의 호환성이 필요한지 여부를 식별하는 데 도움이 됩니다. 팩을 만들 때는 항상 현재 사용 가능한 가장 높은 버전을 사용해야 합니다.|
+| name| String| 이것은 Minecraft에 나타나는 팩의 이름입니다. 필수 입력란입니다.|
+| uuid| String| 다른 팩과 구별하기 위해 사용되는 특수한 타입의 고유 식별자입니다. UUID는 xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx 형식으로 작성됩니다. 여기서 각 x는 16진수 값(0-9 또는 a-f)입니다. 이를 생성하고 고유성을 보장하려면 [온라인 서비스](https://www.uuidgenerator.net/)를 사용하는 것이 좋습니다.|
+| version|Vector [a, b, c] or [SemVer](https://semver.org/) String| [majorVersion, MinorVersion, revision] 형식의 팩 버전입니다. 버전 번호는 이전에 추가한 적이 있는 팩을 추가할 때 사용됩니다. 버전이 더 높으면 새 팩이 이전 팩을 대체하고, 같거나 낮으면 무시됩니다.|
 
 ### modules
 
